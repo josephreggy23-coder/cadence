@@ -128,6 +128,7 @@ def _contingency_pair_counts(labels_a: np.ndarray, labels_b: np.ndarray):
         contingency[a_map[la], b_map[lb]] += 1
 
     def comb2(x):
+        """Return the number of unordered pairs among ``x`` items."""
         return x * (x - 1) // 2
 
     # Sum of C(n_ij, 2) over all cells.
