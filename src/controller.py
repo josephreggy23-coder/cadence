@@ -60,6 +60,7 @@ CADENCE_U_MAX = 8.0
 
 
 def sigmoid(x):
+    """Return the logistic function of ``x``, clipped to avoid overflow."""
     # clip before exp: under strong intervention the logit can run large enough
     # to overflow, which is harmless numerically but produces warning noise that
     # would mask real problems in the logs.
