@@ -9,6 +9,7 @@ from pathlib import Path
 
 
 def compress(source: Path, destination: Path) -> None:
+    """Gzip source to destination with no embedded filename or timestamp."""
     destination.parent.mkdir(parents=True, exist_ok=True)
     with source.open("rb") as input_stream, destination.open("wb") as raw_output:
         with gzip.GzipFile(
