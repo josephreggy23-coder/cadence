@@ -1,3 +1,6 @@
+<!-- umbrella-banner -->
+<p align="center"><img src=".github/banner.png" alt="CADENCE: control track" width="100%"></p>
+
 # CADENCE: Sensor-Aware Glial Calcium Modeling and Control
 
 [![Tests](https://github.com/josephreggy23-coder/cadence/actions/workflows/tests.yml/badge.svg)](https://github.com/josephreggy23-coder/cadence/actions/workflows/tests.yml)
