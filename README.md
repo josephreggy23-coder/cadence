@@ -58,9 +58,10 @@ provenance](data/processed/h1r_astrocytes_v1_provenance.json).
 ### Offset-free robustness check
 
 This is an alternative analysis of the same recordings, not an independent
-replication, assay, or dataset. It does not reuse contextual ΔF/F₀ or AUC and measures each
-ROI's raw median post-minus-pre response and divides the paired slice contrast by
-one robust baseline MAD scale shared by both genotypes. This check is invariant
+replication, assay, or dataset. Rather than reusing contextual ΔF/F₀ or AUC, it
+measures each ROI's raw median post-minus-pre response and divides the paired
+slice contrast by one robust baseline MAD scale shared by both genotypes. This
+check is invariant
 to the arbitrary additive fluorescence offset and to common positive gain.
 
 - NE only: mean KO−WT effect `+11.663` baseline-MAD units; 5/5 slices positive.
