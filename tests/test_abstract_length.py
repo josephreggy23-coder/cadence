@@ -1,3 +1,5 @@
+"""Tests for scripts/check_abstract_length.py (ABSTRACT.md word-count limit)."""
+
 import sys
 import unittest
 from pathlib import Path
