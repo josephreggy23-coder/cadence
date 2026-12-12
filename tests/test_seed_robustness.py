@@ -1,3 +1,5 @@
+"""Tests for src/seed_robustness.py (multi-seed summary of the synthetic benchmark)."""
+
 import json
 import sys
 import unittest
