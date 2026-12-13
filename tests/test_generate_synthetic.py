@@ -1,3 +1,5 @@
+"""Tests for src/generate_synthetic.py (trace simulation, dataset generation and validation)."""
+
 import sys
 import unittest
 from pathlib import Path
