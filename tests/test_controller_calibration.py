@@ -1,3 +1,5 @@
+"""Tests for the baseline exit-hazard refit in src/controller.py (AdaptiveCadence)."""
+
 import sys
 import unittest
 from pathlib import Path
