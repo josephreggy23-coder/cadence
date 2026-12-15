@@ -17,7 +17,8 @@ the [tutorial](docs/tutorial.md) first.
    required provenance and checksums; see [real-data methods](docs/real_data.md).
 4. If a change affects a reported number, regenerate the owned result files and
    figures rather than editing them by hand.
-5. Run the relevant checks from the repository root:
+5. Run the relevant checks from the repository root (Python 3.11 or newer
+   recommended):
 
    ```bash
    python scripts/check_abstract_length.py
