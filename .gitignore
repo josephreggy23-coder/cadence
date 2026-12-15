@@ -25,6 +25,7 @@ ipython_config.py
 # ---- Testing / coverage / type checking ----
 .pytest_cache/
 .mypy_cache/
+.dmypy.json
 .ruff_cache/
 .coverage
 .coverage.*
